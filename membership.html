@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Membership & Fellowship | The Public Affairs</title>
+  <meta name="description" content="Join The Public Affairs membership community of readers, contributing scholars, policy researchers, and national institutions.">
+  <script src="/assets/js/theme.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <!-- PAGE HERO -->
+  <header class="phero">
+    <div class="wrap">
+      <span class="pill-eyebrow">Civic & Intellectual Network</span>
+      <h1>Membership & Fellowship</h1>
+      <p class="lead">
+        Join a distinguished national community of policymakers, jurists, scholars, business executives, and engaged citizens shaping India's policy dialogue.
+      </p>
+    </div>
+  </header>
+
+  <!-- MEMBERSHIP TIERS -->
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2>Membership Tiers</h2>
+          <p>Choose the level of engagement that aligns with your institutional or individual objectives.</p>
+        </div>
+      </div>
+
+      <div class="grid g3 reveal">
+        <!-- 1. Reader -->
+        <div class="card plan">
+          <h3>National Reader</h3>
+          <p style="color:var(--muted);font-size:0.9rem">For engaged citizens and observers</p>
+          <div class="price">Free</div>
+          <ul>
+            <li>Weekly policy and legislative briefing email</li>
+            <li>Unrestricted digital access to all published articles</li>
+            <li>Invitations to public webinars and book discussions</li>
+            <li>Quarterly national governance digest (PDF)</li>
+          </ul>
+          <a class="btn btn-ghost" href="#apply" style="margin-top:auto;width:100%">Join as Reader</a>
+        </div>
+
+        <!-- 2. Contributor (Featured) -->
+        <div class="card plan pop">
+          <span class="plan-ribbon">Recommended</span>
+          <h3>Contributor Fellow</h3>
+          <p style="color:var(--muted);font-size:0.9rem">For writers, lawyers, and policy analysts</p>
+          <div class="price">Free on Approval</div>
+          <ul>
+            <li>Priority 24–48 hour fast-track editorial review</li>
+            <li>Official author profile page with photo, bio, and social links</li>
+            <li>Digital Contributor Badge for social & academic profiles</li>
+            <li>Invitations to closed-door editorial roundtable salons</li>
+            <li>Direct email line to managing editors and desk chiefs</li>
+          </ul>
+          <a class="btn btn-accent" href="#apply" style="margin-top:auto;width:100%">Apply for Contributor</a>
+        </div>
+
+        <!-- 3. Institution -->
+        <div class="card plan">
+          <h3>Institutional Partner</h3>
+          <p style="color:var(--muted);font-size:0.9rem">For think tanks, chambers, NGOs & firms</p>
+          <div class="price">Institutional Advisory</div>
+          <ul>
+            <li>Dedicated editorial and strategic communication support</li>
+            <li>Unlimited press release dissemination on TPA Wire</li>
+            <li>Executive podcast appearances & interview curation</li>
+            <li>SEO and search discoverability consultation</li>
+            <li>Co-branded policy research whitepaper publishing</li>
+          </ul>
+          <a class="btn btn-ghost" href="#apply" style="margin-top:auto;width:100%">Request Institutional Info</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- APPLICATION FORM -->
+  <section class="alt" id="apply">
+    <div class="wrap" style="max-width:760px">
+      <div class="sec-head" style="justify-content:center;text-align:center">
+        <div>
+          <h2>Apply for Membership</h2>
+          <p>Complete your registration below. Our membership desk will confirm your status within 24 hours.</p>
+        </div>
+      </div>
+
+      <div class="formcard reveal">
+        <form class="form" data-type="membership">
+          <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+          <div class="row2">
+            <label>
+              Full Name *
+              <input type="text" name="name" required placeholder="e.g. Dr. Alok Nath">
+            </label>
+            <label>
+              Email Address *
+              <input type="email" name="email" required placeholder="name@institution.com">
+            </label>
+          </div>
+
+          <div class="row2">
+            <label>
+              Phone / WhatsApp
+              <input type="tel" name="phone" placeholder="+91 98765 43210">
+            </label>
+            <label>
+              Organisation / Institution
+              <input type="text" name="organisation" placeholder="e.g. National Law University / NITI Aayog">
+            </label>
+          </div>
+
+          <label>
+            Membership Category *
+            <select name="category" required>
+              <option value="Contributor">Contributor Fellow (Writers, Scholars & Advocates)</option>
+              <option value="Reader">National Reader (Weekly Briefing & Events)</option>
+              <option value="Institution">Institutional Partner (Think Tanks & Corporate Affairs)</option>
+            </select>
+          </label>
+
+          <label>
+            Area of Focus & Statement of Interest
+            <textarea name="message" style="min-height:120px" placeholder="Share a few words about your background, publications, or areas of interest..."></textarea>
+          </label>
+
+          <button class="btn btn-accent" type="submit" style="width:100%">
+            Submit Membership Application
+          </button>
+        </form>
+
+        <div class="form-msg" role="status" style="margin-top:18px"></div>
+      </div>
+    </div>
+  </section>
+
+  <div id="site-footer"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+  <script src="/assets/js/config.js"></script>
+  <script src="/assets/js/app.js"></script>
+</body>
+</html>

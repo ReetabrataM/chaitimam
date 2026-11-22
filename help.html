@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Help & Grievance Redressal | The Public Affairs</title>
+  <meta name="description" content="Answers to common questions, editorial contact details, and help desk for The Public Affairs.">
+  <script src="/assets/js/theme.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <!-- PAGE HERO -->
+  <header class="phero">
+    <div class="wrap">
+      <span class="pill-eyebrow">Support & Editorial Inquiries</span>
+      <h1>Help & Editorial Contacts</h1>
+      <p class="lead">
+        Find answers to frequently asked questions about pitching, publishing, subscriptions, and editorial corrections, or get in touch with our desk directly.
+      </p>
+    </div>
+  </header>
+
+  <!-- FAQS & CONTACT FORM SPLIT -->
+  <section>
+    <div class="wrap split" style="align-items:start">
+      <!-- LEFT: FREQUENT QUESTIONS & DIRECT CONTACT -->
+      <div class="reveal">
+        <h2>Frequently Answered Questions</h2>
+        <p style="margin:14px 0 24px">Quick guidance on publishing, syndication, and editorial protocols.</p>
+
+        <details>
+          <summary>How can I publish my article on The Public Affairs?</summary>
+          <p>Visit our dedicated <a href="/write-for-us" style="color:var(--accent);text-decoration:underline">Write for Us Page</a>. Prepare an original manuscript between 800 and 1,500 words, provide your author bio, and submit via the form or email it to <strong>editor@thepublicaffairs.com</strong>.</p>
+        </details>
+
+        <details>
+          <summary>How do I submit an official institutional press release?</summary>
+          <p>Use our <a href="/press-release" style="color:var(--accent);text-decoration:underline">Press Release Page</a> to submit verified announcements. Include high-resolution media kit links, spokesperson quotes, and clear embargo dates.</p>
+        </details>
+
+        <details>
+          <summary>What is your editorial turnaround time for contributor pitches?</summary>
+          <p>Our editorial desk reviews article submissions within <strong>48 to 72 hours</strong>. If your article is accepted, you will receive an acceptance notice and an anticipated publication schedule.</p>
+        </details>
+
+        <details>
+          <summary>What is your policy on factual corrections?</summary>
+          <p>The Public Affairs is committed to uncompromised accuracy. If an error of fact is detected in any published piece, we update the story promptly with an explicit editor's correction note at the bottom detailing the modification.</p>
+        </details>
+
+        <details>
+          <summary>How do I contact the Editor-in-Chief directly?</summary>
+          <p>You can write directly to our editorial management team at <a href="mailto:editor@thepublicaffairs.com" style="color:var(--accent);font-weight:700">editor@thepublicaffairs.com</a>. For administrative matters, reach <a href="mailto:admin@thepublicaffairs.com" style="color:var(--accent);font-weight:700">admin@thepublicaffairs.com</a>.</p>
+        </details>
+
+        <div class="card" style="margin-top:32px;background:var(--surface)">
+          <h4>Direct Editorial Desks</h4>
+          <ul style="list-style:none;margin-top:12px;display:grid;gap:8px;font-size:0.92rem">
+            <li>📧 <strong>General Editorial:</strong> editor@thepublicaffairs.com</li>
+            <li>📧 <strong>Admin & Governance:</strong> admin@thepublicaffairs.com</li>
+            <li>📍 <strong>Office:</strong> Institutional Area, New Delhi, India</li>
+            <li>⏰ <strong>Editorial Hours:</strong> Monday – Friday, 09:30 AM – 06:30 PM IST</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- RIGHT: HELP MESSAGE FORM -->
+      <div>
+        <div class="formcard reveal">
+          <div class="formcard-head">
+            <h3>Send a Message</h3>
+            <p>Need support, wish to report an issue, or propose a partnership? Reach our desk.</p>
+          </div>
+
+          <form class="form" data-type="help">
+            <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+            <div class="row2">
+              <label>
+                Your Name *
+                <input type="text" name="name" required placeholder="e.g. Suman Sen">
+              </label>
+              <label>
+                Email Address *
+                <input type="email" name="email" required placeholder="suman@email.com">
+              </label>
+            </div>
+
+            <div class="row2">
+              <label>
+                Phone Number
+                <input type="tel" name="phone" placeholder="+91 98765 43210">
+              </label>
+              <label>
+                Category of Query *
+                <select name="category" required>
+                  <option value="Editorial Inquiry">Editorial & Pitching Inquiry</option>
+                  <option value="Press Release Query">Press Release & Media Distribution</option>
+                  <option value="Grievance / Correction">Grievance or Factual Correction</option>
+                  <option value="Partnership">Institutional Partnership</option>
+                  <option value="Technical Support">Website or Technical Issue</option>
+                  <option value="Other">Other</option>
+                </select>
+              </label>
+            </div>
+
+            <label>
+              Subject *
+              <input type="text" name="subject" required placeholder="Brief summary of your question or issue">
+            </label>
+
+            <label>
+              Detailed Message *
+              <textarea name="message" style="min-height:160px" required placeholder="Describe your question, request, or issue with relevant links or details..."></textarea>
+            </label>
+
+            <button class="btn btn-accent" type="submit" style="width:100%">
+              Transmit Message
+            </button>
+          </form>
+
+          <div class="form-msg" role="status" style="margin-top:18px"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div id="site-footer"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+  <script src="/assets/js/config.js"></script>
+  <script src="/assets/js/app.js"></script>
+</body>
+</html>
