@@ -1,4 +1,4 @@
-// ====================================================================
+﻿// ====================================================================
 // The Public Affairs (TPA) - Main Application Logic
 // ====================================================================
 (function() {
@@ -78,12 +78,12 @@
       <div class="topbar">
         <div class="wrap topbar-in">
           <div class="topbar-meta">
-            <span>📅 ${getTodayDateString()}</span>
-            <span>📍 New Delhi • National Edition</span>
+            <span>ðŸ“… ${getTodayDateString()}</span>
+            <span>ðŸ“ New Delhi â€¢ National Edition</span>
             <span class="topbar-badge">Independent & Unbiased</span>
           </div>
           <div class="topbar-links">
-            <a href="mailto:${C.EMAIL}">✉️ ${C.EMAIL}</a>
+            <a href="mailto:${C.EMAIL}">âœ‰ï¸ ${C.EMAIL}</a>
             <a href="/write-for-us">Editorial Pitch</a>
             <a href="/admin">Admin Sign-in</a>
           </div>
@@ -92,19 +92,19 @@
 
       <header class="hdr" role="banner">
         <div class="wrap masthead-in">
-          <a class="brand-pagc" href="/" aria-label="PAGC — Public Affairs and Governance Council">
+          <a class="brand-pagc" href="/" aria-label="PAGC â€” Public Affairs and Governance Council">
             <img src="/assets/img/pagc-logo.jpg" alt="PAGC - Public Affairs and Governance Council">
           </a>
 
           <a class="brand-tpa" href="/" aria-label="${C.SITE_NAME} Home">
-            <img src="/assets/img/tpa-logo.jpg" alt="The Public Affairs — Governance • Policy • Public Interest">
+            <img src="/assets/img/tpa-logo.jpg" alt="The Public Affairs â€” Governance â€¢ Policy â€¢ Public Interest">
           </a>
 
           <div class="hdr-act">
             <button class="icon-btn" id="theme" aria-label="Toggle light or dark theme" title="Toggle Theme">
               ${I.sun}${I.moon}
             </button>
-            <a class="btn btn-sm btn-accent" href="/write-for-us">Write for Us</a>
+            <a class="btn btn-sm" href="/write-for-us" style="background:#c9a84c;color:#0c1e36;font-weight:700;border:none">Write for Us</a>
             <button class="icon-btn" id="burger" aria-label="Toggle menu" aria-expanded="false">
               ${I.menu}
             </button>
@@ -114,13 +114,13 @@
         <div class="hdr-nav-bar">
           <div class="wrap">
             <nav class="nav" id="nav" aria-label="Main Navigation">
-              ${mainNav.map(renderNavLink).join('')}
               <div class="dd">
-                <button type="button" aria-haspopup="true">More ▾</button>
+                <button type="button" aria-haspopup="true">Pages â–¾</button>
                 <div class="dd-menu">
-                  ${moreNav.map(renderNavLink).join('')}
+                  ${mainNav.map(renderNavLink).join('')}
                 </div>
               </div>
+              ${moreNav.map(renderNavLink).join('')}
             </nav>
           </div>
         </div>
@@ -137,14 +137,14 @@
           <div class="ftr-grid">
             <div>
               <div class="ftr-logos">
-                <a href="/" aria-label="PAGC — Public Affairs and Governance Council">
+                <a href="/" aria-label="PAGC â€” Public Affairs and Governance Council">
                   <img src="/assets/img/pagc-logo.jpg" alt="PAGC - Public Affairs and Governance Council">
                 </a>
                 <a href="/" aria-label="${C.SITE_NAME}">
                   <img src="/assets/img/tpa-logo.jpg" alt="The Public Affairs">
                 </a>
               </div>
-              <p>We are an independent, national-oriented media and public affairs organisation committed to strengthening the exchange of information, ideas and perspectives across India’s political, governmental, legal, economic and business landscape.</p>
+              <p>We are an independent, national-oriented media and public affairs organisation committed to strengthening the exchange of information, ideas and perspectives across Indiaâ€™s political, governmental, legal, economic and business landscape.</p>
               <p style="margin-top:10px;font-size:0.86rem;opacity:0.85">Editorial Desk: <a href="mailto:${C.EMAIL}" style="color:var(--accent);text-decoration:underline">${C.EMAIL}</a></p>
             </div>
 
@@ -181,11 +181,11 @@
           </div>
 
           <div class="ftr-bot">
-            <div>© ${new Date().getFullYear()} The Public Affairs. All rights reserved. Registered National Media Platform.</div>
+            <div>Â© ${new Date().getFullYear()} The Public Affairs. All rights reserved. Registered National Media Platform.</div>
             <div>
-              <a href="/about">About</a> • 
-              <a href="/write-for-us">Editorial Guidelines</a> • 
-              <a href="/help">Contact & Support</a> • 
+              <a href="/about">About</a> â€¢ 
+              <a href="/write-for-us">Editorial Guidelines</a> â€¢ 
+              <a href="/help">Contact & Support</a> â€¢ 
               <a href="/admin">Staff Login</a>
             </div>
           </div>
@@ -297,7 +297,7 @@
     const originalBtnText = submitBtn ? submitBtn.textContent : '';
     if (submitBtn) {
       submitBtn.disabled = true;
-      submitBtn.textContent = 'Transmitting…';
+      submitBtn.textContent = 'Transmittingâ€¦';
     }
 
     let supabaseSaved = false;
@@ -334,17 +334,17 @@
 
     // Contextual success messages
     if (row.type === 'newsletter') {
-      showMsg('ok', '✓ You have subscribed to The Public Affairs weekly briefing. Thank you!');
+      showMsg('ok', 'âœ“ You have subscribed to The Public Affairs weekly briefing. Thank you!');
     } else if (row.type === 'article') {
-      showMsg('ok', `<strong>✓ Article Submitted for Editorial Review</strong><br>Thank you, ${esc(row.name || 'contributor')}. Your draft has been recorded in our editorial queue. Our editorial desk will evaluate your piece within <strong>48 to 72 hours</strong> and reply to <strong>${esc(row.email)}</strong>.<br><small>Direct queries: <a href="mailto:${C.EMAIL}">${C.EMAIL}</a></small>`);
+      showMsg('ok', `<strong>âœ“ Article Submitted for Editorial Review</strong><br>Thank you, ${esc(row.name || 'contributor')}. Your draft has been recorded in our editorial queue. Our editorial desk will evaluate your piece within <strong>48 to 72 hours</strong> and reply to <strong>${esc(row.email)}</strong>.<br><small>Direct queries: <a href="mailto:${C.EMAIL}">${C.EMAIL}</a></small>`);
     } else if (row.type === 'press_release') {
-      showMsg('ok', `<strong>✓ Press Release Received</strong><br>Your announcement has been forwarded to our newsroom wire team for verification and scheduling. We will contact you at <strong>${esc(row.email)}</strong> shortly.`);
+      showMsg('ok', `<strong>âœ“ Press Release Received</strong><br>Your announcement has been forwarded to our newsroom wire team for verification and scheduling. We will contact you at <strong>${esc(row.email)}</strong> shortly.`);
     } else if (row.type === 'membership') {
-      showMsg('ok', `<strong>✓ Membership Application Received</strong><br>Our community desk will review your details and issue your contributor credentials.`);
+      showMsg('ok', `<strong>âœ“ Membership Application Received</strong><br>Our community desk will review your details and issue your contributor credentials.`);
     } else if (row.type === 'career') {
-      showMsg('ok', `<strong>✓ Application Received</strong><br>Our recruitment and editorial team will review your application and portfolio.`);
+      showMsg('ok', `<strong>âœ“ Application Received</strong><br>Our recruitment and editorial team will review your application and portfolio.`);
     } else {
-      showMsg('ok', '✓ Submission received! Our team will respond to your registered email shortly.');
+      showMsg('ok', 'âœ“ Submission received! Our team will respond to your registered email shortly.');
     }
   });
 
@@ -454,7 +454,7 @@
   const renderCompactItem = post => `
     <a href="/post?id=${encodeURIComponent(post.id)}">
       <h5>${esc(post.title)}</h5>
-      <div class="meta">${categoryLabels[post.category] || 'News'} • ${fmt(post.created_at)}</div>
+      <div class="meta">${categoryLabels[post.category] || 'News'} â€¢ ${fmt(post.created_at)}</div>
     </a>
   `;
 
@@ -515,9 +515,9 @@
           <h1>${esc(post.title)}</h1>
           <div class="article-meta">
             <span>By <strong>${esc(post.author || 'Editorial Desk')}</strong></span>
-            <span>•</span>
+            <span>â€¢</span>
             <span>Published on ${fmt(post.created_at)}</span>
-            <span>•</span>
+            <span>â€¢</span>
             <span>${post.read_time || '4 min read'}</span>
           </div>
         </div>
@@ -525,7 +525,7 @@
           ${paragraphs}
         </div>
         <div style="margin-top:48px;padding-top:24px;border-top:1.5px solid var(--line);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px">
-          <a class="btn btn-ghost" href="/news">← Back to News</a>
+          <a class="btn btn-ghost" href="/news">â† Back to News</a>
           <a class="btn btn-accent" href="/write-for-us">Submit Your Commentary</a>
         </div>
       `;
@@ -548,3 +548,4 @@
     $$('.reveal').forEach(el => el.classList.add('in'));
   }
 })();
+
