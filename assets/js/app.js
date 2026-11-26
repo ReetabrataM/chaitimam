@@ -92,36 +92,28 @@
 
       <header class="hdr" role="banner">
         <div class="wrap masthead-in">
-          <a class="brand-pagc" href="/" aria-label="PAGC â€” Public Affairs and Governance Council">
+          <a class="brand-pagc" href="/" aria-label="PAGC — Public Affairs and Governance Council">
             <img src="/assets/img/pagc-logo.jpg" alt="PAGC - Public Affairs and Governance Council">
           </a>
 
           <a class="brand-tpa" href="/" aria-label="${C.SITE_NAME} Home">
-            <img src="/assets/img/tpa-logo.jpg" alt="The Public Affairs â€” Governance â€¢ Policy â€¢ Public Interest">
+            <img src="/assets/img/tpa-logo.jpg" alt="The Public Affairs — Governance • Policy • Public Interest">
           </a>
 
           <div class="hdr-act">
+            <div class="dd nav-dd" id="nav-dd">
+              <button type="button" class="btn btn-sm btn-accent nav-dd-btn" id="menu-toggle" aria-haspopup="true" aria-expanded="false">
+                ${I.menu}<span>Menu ▾</span>
+              </button>
+              <div class="dd-menu" id="nav" role="menu" aria-label="Main Navigation">
+                ${mainNav.map(renderNavLink).join('')}
+                <div class="dd-divider"></div>
+                ${moreNav.map(renderNavLink).join('')}
+              </div>
+            </div>
             <button class="icon-btn" id="theme" aria-label="Toggle light or dark theme" title="Toggle Theme">
               ${I.sun}${I.moon}
             </button>
-            <a class="btn btn-sm" href="/write-for-us" style="background:#c9a84c;color:#0c1e36;font-weight:700;border:none">Write for Us</a>
-            <button class="icon-btn" id="burger" aria-label="Toggle menu" aria-expanded="false">
-              ${I.menu}
-            </button>
-          </div>
-        </div>
-
-        <div class="hdr-nav-bar">
-          <div class="wrap">
-            <nav class="nav" id="nav" aria-label="Main Navigation">
-              <div class="dd">
-                <button type="button" aria-haspopup="true">Pages â–¾</button>
-                <div class="dd-menu">
-                  ${mainNav.map(renderNavLink).join('')}
-                </div>
-              </div>
-              ${moreNav.map(renderNavLink).join('')}
-            </nav>
           </div>
         </div>
       </header>
@@ -204,14 +196,18 @@
       localStorage.setItem('tpa-theme', next);
     }
 
-    // Mobile Hamburger
-    const burger = e.target.closest('#burger');
-    if (burger) {
-      const nav = $('#nav');
-      if (nav) {
-        const isOpen = nav.classList.toggle('open');
-        burger.setAttribute('aria-expanded', String(isOpen));
-      }
+    // Dropdown Navigation Menu
+    const menuToggle = e.target.closest('#menu-toggle');
+    const navDd = $('#nav-dd');
+    if (menuToggle && navDd) {
+      const isOpen = navDd.classList.toggle('open');
+      menuToggle.setAttribute('aria-expanded', String(isOpen));
+      return;
+    }
+    if (navDd && !e.target.closest('#nav-dd')) {
+      navDd.classList.remove('open');
+      const btn = $('#menu-toggle');
+      if (btn) btn.setAttribute('aria-expanded', 'false');
     }
   });
 
