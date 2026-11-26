@@ -91,24 +91,14 @@
       </div>
 
       <header class="hdr" role="banner">
-        <div class="wrap hdr-in">
-          <a class="logo" href="/" aria-label="${C.SITE_NAME} Home">
-            <span class="logo-mark">TPA</span>
-            <span class="logo-txt">
-              <span class="logo-title">${C.SITE_NAME}</span>
-              <span class="logo-tag">${C.TAGLINE || 'Journalism. Public Affairs. National Perspective.'}</span>
-            </span>
+        <div class="wrap masthead-in">
+          <a class="brand-pagc" href="/" aria-label="PAGC — Public Affairs and Governance Council">
+            <img src="/assets/img/pagc-logo.jpg" alt="PAGC - Public Affairs and Governance Council">
           </a>
 
-          <nav class="nav" id="nav" aria-label="Main Navigation">
-            ${mainNav.map(renderNavLink).join('')}
-            <div class="dd">
-              <button type="button" aria-haspopup="true">More ▾</button>
-              <div class="dd-menu">
-                ${moreNav.map(renderNavLink).join('')}
-              </div>
-            </div>
-          </nav>
+          <a class="brand-tpa" href="/" aria-label="${C.SITE_NAME} Home">
+            <img src="/assets/img/tpa-logo.jpg" alt="The Public Affairs — Governance • Policy • Public Interest">
+          </a>
 
           <div class="hdr-act">
             <button class="icon-btn" id="theme" aria-label="Toggle light or dark theme" title="Toggle Theme">
@@ -118,6 +108,20 @@
             <button class="icon-btn" id="burger" aria-label="Toggle menu" aria-expanded="false">
               ${I.menu}
             </button>
+          </div>
+        </div>
+
+        <div class="hdr-nav-bar">
+          <div class="wrap">
+            <nav class="nav" id="nav" aria-label="Main Navigation">
+              ${mainNav.map(renderNavLink).join('')}
+              <div class="dd">
+                <button type="button" aria-haspopup="true">More ▾</button>
+                <div class="dd-menu">
+                  ${moreNav.map(renderNavLink).join('')}
+                </div>
+              </div>
+            </nav>
           </div>
         </div>
       </header>
@@ -132,13 +136,14 @@
         <div class="wrap">
           <div class="ftr-grid">
             <div>
-              <a class="logo" href="/">
-                <span class="logo-mark">TPA</span>
-                <span class="logo-txt">
-                  <span class="logo-title" style="color:#fff">${C.SITE_NAME}</span>
-                  <span class="logo-tag" style="color:rgba(255,255,255,0.7)">Journalism. Public Affairs. National Perspective.</span>
-                </span>
-              </a>
+              <div class="ftr-logos">
+                <a href="/" aria-label="PAGC — Public Affairs and Governance Council">
+                  <img src="/assets/img/pagc-logo.jpg" alt="PAGC - Public Affairs and Governance Council">
+                </a>
+                <a href="/" aria-label="${C.SITE_NAME}">
+                  <img src="/assets/img/tpa-logo.jpg" alt="The Public Affairs">
+                </a>
+              </div>
               <p>We are an independent, national-oriented media and public affairs organisation committed to strengthening the exchange of information, ideas and perspectives across India’s political, governmental, legal, economic and business landscape.</p>
               <p style="margin-top:10px;font-size:0.86rem;opacity:0.85">Editorial Desk: <a href="mailto:${C.EMAIL}" style="color:var(--accent);text-decoration:underline">${C.EMAIL}</a></p>
             </div>
